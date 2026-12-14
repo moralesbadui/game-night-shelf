@@ -1,4 +1,4 @@
-# Game Night Shelf (website)
+# Morales Agosto Board Games (website)
 
 Two files make up the whole site:
 

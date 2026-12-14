@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Our board game collection: a map by rating and weight, with filters for players, time and age.">
-<meta property="og:title" content="Game Night Shelf">
+<meta property="og:title" content="Morales Agosto Board Games">
 <meta property="og:description" content="Our board game collection, mapped by rating and weight.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%231F7A5A%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2212%22 fill=%22%23F3F1EA%22/%3E%3C/svg%3E">
-<title>Game Night Shelf</title>
+<title>Morales Agosto Board Games</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap">
@@ -3364,7 +3364,7 @@
  }
 };</script>
 <script>
-/* Game Night Shelf, standalone edition.
+/* Morales Agosto Board Games, standalone edition.
    Replaces the claude.ai runtime with: data.json (published copy), a private
    in-browser draft for the owner (?edit), and normal browser downloads. */
 (function () {
@@ -3479,6 +3479,9 @@
   .topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 6; background: var(--bg); border-bottom: 1px solid var(--line); }
   .topbar .inner { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 10px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .brand { font-family: var(--display); font-weight: 800; font-size: 20px; letter-spacing: -0.01em; margin-right: auto; }
+  html.is-phone .brand, .brand { min-width: 0; line-height: 1.1; }
+  @media (max-width: 520px) { .brand { font-size: 15px; } }
+  html.is-phone .brand { font-size: 15px; }
   .tabs { display: flex; gap: 4px; background: var(--surface-2); padding: 4px; border-radius: 999px; }
   .tab { border: 0; background: transparent; padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 14px; color: var(--muted); cursor: pointer; text-decoration: none; }
   .tab[aria-current="page"] { background: var(--surface); color: var(--fg); box-shadow: 0 1px 2px rgba(0,0,0,.12); }
@@ -3679,7 +3682,7 @@
 
 <header class="topbar" id="topbar">
   <div class="inner">
-    <div class="brand">Game Night Shelf</div>
+    <div class="brand">Morales Agosto Board Games</div>
     <span class="sync" id="sync" aria-live="polite">Loading your collection…</span>
     <nav class="tabs" aria-label="Sections">
       <a class="tab" href="#map" data-view="map">Map</a>
